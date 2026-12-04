@@ -1,0 +1,144 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:07 Comercial Pecuario B2F 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Campanhas de venda direta ao pecuarista: insumos por época e 
+ momento de assistência.
+BEGIN:VEVENT
+UID:e22fe89203578ce03c65efb2c8e77607@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Campanha: IATF e estação de monta (sêmen\, hormônios\, assistê
+ ncia veterinária) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Assist
+ ência: protocolo de IATF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51bcfdd5608eb85215372f88384a787e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270316
+SUMMARY:Campanha: manejo de pasto nas águas (adubação de cobertura e con
+ trole de plantas daninhas) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Insumo-
+ chave: adubo\, herbicida de pasto.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0865c5b1f8aa874c5509b28642ad91f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Campanha: diferimento e planejamento da seca (silagem e feno) (data
+  a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Assist
+ ência: dimensionamento da reserva alimentar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ece5d6a5779f3b80914e6ef5f8469cdc@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270516
+SUMMARY:Pré-venda de sal proteinado/proteico-energético para a seca (data
+  a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Fechar 
+ compra antes da seca\; barter com bezerro/boi.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7273e5411836e0cbf3acf1cfab0b128c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270517
+SUMMARY:Campanha em feiras pecuárias (genética\, nutrição\, balança\, 
+ cerca) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Foco em
+  leilões\, contato direto e crédito de investimento.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6645bc8a581b2cbe979851ca86a0a26@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Campanha: início da seca\, vermifugação estratégica e suplement
+ ação (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Insumo-
+ chave: vermífugo\, sal\, ração\, mineral.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33235caa67bc6f14dd71f8c1990efda3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20271001
+SUMMARY:Assistência: ajuste de lotação\, creep-feeding e terminação a 
+ pasto (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Visita 
+ técnica de nutrição.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3c3e2a25e642ec7850bde7890b30cf36@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20271016
+SUMMARY:Campanha: sementes de forrageiras e correção de solo para reforma
+  (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Antecip
+ ar compra para o plantio nas primeiras chuvas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1234fbaccace2a24e012778aed3cc09e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271216
+SUMMARY:Campanha: reforma de pasto\, adubação e plantio (início das águ
+ as) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Insumo-
+ chave: semente\, calcário\, fosfato\, nitrogenado.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6abb1a5c1cad5402dfa87b191c3b1cda@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Campanha: IATF e estação de monta (sêmen\, hormônios\, assistê
+ ncia veterinária) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Assist
+ ência: protocolo de IATF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d40c76938bbf5912933007c4675d3154@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Campanha de fim de ano: cercas\, bebedouros\, balanças e máquinas
+  (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Aprovei
+ tar fim de ano fiscal e crédito de investimento.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,288 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:04 Eventos Agricultura Brasil 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Principais eventos agrícolas de 2027\, incluindo os da Leadcu
+ ltura.
+BEGIN:VEVENT
+UID:8206fe147125774e49f8afd2bf81cf91@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270121
+SUMMARY:Fertilizer Latino Americano
+DESCRIPTION:Status: Confirmado\nLocal/região: Rio de Janeiro/RJ\nFonte: ht
+ tps://www.nfeiras.com/agricola/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f63ed0b6d4f06313f5c5535b19f56474@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270127
+DTEND;VALUE=DATE:20270131
+SUMMARY:SEALBA Show
+DESCRIPTION:Status: Confirmado\nLocal/região: Itabaiana/SE\nFonte: https:/
+ /mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c06ee389b57e57c1ee344e3ce6f0d21d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Show Rural Coopavel (39ª edição)
+DESCRIPTION:Status: Confirmado\nLocal/região: Cascavel/PR\nFonte: https://
+ mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aca2347acae199085843c6b1c6090932@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270224
+DTEND;VALUE=DATE:20270228
+SUMMARY:ExpoAgro Cotricampo
+DESCRIPTION:Status: Confirmado\nLocal/região: Campo Novo/RS\nFonte: https:
+ //mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:31875086264b0046ce3d6e58f293f5ac@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270225
+DTEND;VALUE=DATE:20270228
+SUMMARY:II INOVABIO (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: São Paulo/SP\nFonte: https:
+ //www.agrolink.com.br/eventos
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:434574d4231a4bb91d407b8c1339e79f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270308
+DTEND;VALUE=DATE:20270313
+SUMMARY:Expodireto Cotrijal
+DESCRIPTION:Status: Confirmado\nLocal/região: Não-Me-Toque/RS\nFonte: htt
+ ps://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c944acf57aa2015c0f3ee36afd06395@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:25ª Expoagro Afubra
+DESCRIPTION:Status: Confirmado\nLocal/região: Rio Pardo/RS\nFonte: https:/
+ /mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5e38fac3d12a80aec78716f41c8f81b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270326
+SUMMARY:Show Safra Mato Grosso
+DESCRIPTION:Status: Confirmado\nLocal/região: Lucas do Rio Verde/MT\nFonte
+ : https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7c05d87a1f2b0721717a6c5ce9714c6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270403
+SUMMARY:Farm Show MT (11ª edição)
+DESCRIPTION:Status: Confirmado\nLocal/região: MT (local a definir)\nFonte:
+  https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b9264b70bcab870975b3d95740437aa5@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270403
+DTEND;VALUE=DATE:20270412
+SUMMARY:EXPOFAR
+DESCRIPTION:Status: Confirmado\nLocal/região: Fartura/SP\nFonte: https://m
+ apadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85501c62b9f6d39e29d3477bc68e5148@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tecnoshow Comigo
+DESCRIPTION:Status: Confirmado\nLocal/região: Rio Verde/GO\nFonte: https:/
+ /www.canalrural.com.br/agricultura/tecnoshow-comigo-2026-reflete-cautela-n
+ o-agro-mas-movimenta-economia-de-rio-verde/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f8b9e9721b014b1908979b933f58e61c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Fruit Attraction São Paulo
+DESCRIPTION:Status: Confirmado\nLocal/região: São Paulo/SP\nFonte: https:
+ //mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eca506ac815301714c8ed9564058804f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270419
+SUMMARY:ExpoLondrina
+DESCRIPTION:Status: Confirmado\nLocal/região: Londrina/PR\nFonte: https://
+ mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:889a031647a4b47961fda5d2be17e990@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270417
+SUMMARY:Parecis SuperAgro (18ª edição)
+DESCRIPTION:Status: Confirmado\nLocal/região: MT (local a definir)\nFonte:
+  https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6600b6c6556a0f8049b76b8a3f6c4f04@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270420
+DTEND;VALUE=DATE:20270424
+SUMMARY:Norte Show
+DESCRIPTION:Status: Confirmado\nLocal/região: MT (local a definir)\nFonte:
+  https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7a3e437e21c04031cf6c69a48293f056@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:Agrishow
+DESCRIPTION:Status: Confirmado\nLocal/região: Ribeirão Preto/SP\nFonte: h
+ ttps://www.agrishow.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddfa8ffe69c1cf32fa6c32cfb3f1cb5f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270429
+DTEND;VALUE=DATE:20270503
+SUMMARY:ExpoSol (25ª edição)
+DESCRIPTION:Status: Confirmado\nLocal/região: RS (local a definir)\nFonte:
+  https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9a419351721b93f1b7773687d0e711b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270508
+SUMMARY:Leadcultura Insights (online\, pós-Agrishow) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Online\nFonte: Informação 
+ do Ben (fim de abril/começo de maio\, ticket R$ 97)\nObs.: Data exata a d
+ efinir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9f543e77cc209b8a0ae9263a5360c8e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270517
+SUMMARY:Expoingá
+DESCRIPTION:Status: Confirmado\nLocal/região: PR (local a definir)\nFonte:
+  https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb2c53594df8c0f7e6ad73f443be8ca4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:FENAGRA
+DESCRIPTION:Status: Confirmado\nLocal/região: São Paulo/SP (Anhembi)\nFon
+ te: https://www.nfeiras.com/agricola/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c513b8e4b78dc6168a6ac140d7e2fa86@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270613
+SUMMARY:Bahia Farm Show (21ª edição)
+DESCRIPTION:Status: Confirmado\nLocal/região: Luís Eduardo Magalhães/BA\
+ nFonte: https://comprerural.com/bahia-farm-show-encerra-com-balanco-positi
+ vo-e-anuncia-data-da-proxima-edicao/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9222087554fd463920cf20664354e702@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Hortitec (32ª edição\, prevista) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Holambra/SP\nFonte: https://
+ revistacultivar.com.br/noticias?categoria=hortitec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b10e4bdf9994a4b658873e1fafa96d2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270901
+SUMMARY:Imersão S.A.F.R.A. 10x (Leadcultura\, presencial\, 2 dias) (data a
+  confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Alphaville/SP\nFonte: Inform
+ ação do Ben (agosto de 2027)\nObs.: Dia exato a definir\; 1 dia de imers
+ ão + 1 dia de network\, 150 pessoas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9b85c11dd2f3e56b0a8d93e649b79995@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270814
+SUMMARY:Fenasucro & Agrocana
+DESCRIPTION:Status: Confirmado\nLocal/região: Sertãozinho/SP\nFonte: http
+ s://www.nfeiras.com/maquinas-agricolas/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6320742efeb9f52d8bfd770595d8a603@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270906
+SUMMARY:Expointer (50ª edição)
+DESCRIPTION:Status: Confirmado\nLocal/região: Esteio/RS\nFonte: https://ww
+ w.coisasdaroca.com/feiras-agropecuarias/datas-expointer-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6f041871e43ee6deb5f4b31ed3047e4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270927
+SUMMARY:Expoflora
+DESCRIPTION:Status: Confirmado\nLocal/região: Holambra/SP\nFonte: https://
+ www.nfeiras.com/agricola/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:781072ff447b6732b690beadbe6fc4c3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Conacredi (participação da Leadcultura/CHA) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: A definir\nFonte: Informaç
+ ão do Ben (edição 2026: 11 e 12/11)\nObs.: Projeção baseada na ediç
+ ão 2026.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

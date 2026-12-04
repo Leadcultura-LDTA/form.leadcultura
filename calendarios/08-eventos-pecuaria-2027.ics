@@ -1,0 +1,137 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:08 Eventos Pecuaria Brasil 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Principais eventos de pecuária de 2027\, incluindo os da Lead
+ cultura.
+BEGIN:VEVENT
+UID:bd26fcac35de4ed2adf14438e4d663e9@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270206
+SUMMARY:Show Rural Coopavel (pecuária e suinocultura)
+DESCRIPTION:Status: Confirmado\nLocal/região: Cascavel/PR\nFonte: https://
+ mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:baf2410ba83cf3f69b0dc873dc57e83a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tecnoshow Comigo (agricultura e pecuária)
+DESCRIPTION:Status: Confirmado\nLocal/região: Rio Verde/GO\nFonte: https:/
+ /www.canalrural.com.br/agricultura/tecnoshow-comigo-2026-reflete-cautela-n
+ o-agro-mas-movimenta-economia-de-rio-verde/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22f05e2f24ac99441cc2ddd00c9469b7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270419
+SUMMARY:ExpoLondrina (exposição agropecuária)
+DESCRIPTION:Status: Confirmado\nLocal/região: Londrina/PR\nFonte: https://
+ mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c025af2743bdb187c646814d08eff3db@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270414
+DTEND;VALUE=DATE:20270416
+SUMMARY:FAVESU (Feira da Proteína Animal Capixaba)
+DESCRIPTION:Status: Confirmado\nLocal/região: ES (local a definir)\nFonte:
+  https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a935620964b5a7a7dbc722a72ce0c3ea@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270424
+DTEND;VALUE=DATE:20270503
+SUMMARY:ExpoZebu (92ª edição\, projetada pelo padrão de 2026: 25/04 a 0
+ 3/05) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Uberaba/MG\nFonte: https://e
+ xpozebu.com.br/common/uploads/z_configuracao/programacao--91---expozebu---
+ julgamentos-33636.pdf
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:714180e16c87357dbb9b6aa4d931919d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270508
+SUMMARY:Leadcultura Insights (online\, pós-Agrishow) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Online\nFonte: Informação 
+ do Ben\nObs.: Data exata a definir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a6587e6eb80c7011f058cfce8a4484a2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270517
+SUMMARY:Expogrande
+DESCRIPTION:Status: Confirmado\nLocal/região: Campo Grande/MS\nFonte: http
+ s://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf99c6470bba721bb58602cbb68e1a3f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270506
+DTEND;VALUE=DATE:20270517
+SUMMARY:Expoingá
+DESCRIPTION:Status: Confirmado\nLocal/região: PR (local a definir)\nFonte:
+  https://mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e7d5d1da784b8e0a5b57c6037186d7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270512
+DTEND;VALUE=DATE:20270517
+SUMMARY:Fenasul Expoleite
+DESCRIPTION:Status: Confirmado\nLocal/região: Esteio/RS (confirmar)\nFonte
+ : Levantamento anterior da sessão
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:87ad5741c8c017d39f8993f9c5ee3b84@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270607
+DTEND;VALUE=DATE:20270613
+SUMMARY:Bahia Farm Show (pecuária)
+DESCRIPTION:Status: Confirmado\nLocal/região: Luís Eduardo Magalhães/BA\
+ nFonte: https://comprerural.com/bahia-farm-show-encerra-com-balanco-positi
+ vo-e-anuncia-data-da-proxima-edicao/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb672d20012758eaed9671d4c2460eda@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270901
+SUMMARY:Imersão S.A.F.R.A. 10x (Leadcultura\, presencial) (data a confirma
+ r)
+DESCRIPTION:Status: Projeção\nLocal/região: Alphaville/SP\nFonte: Inform
+ ação do Ben (agosto de 2027)\nObs.: Dia exato a definir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5dbb068bb56974cc45d598159552825f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270906
+SUMMARY:Expointer (pecuária e leilões)
+DESCRIPTION:Status: Confirmado\nLocal/região: Esteio/RS\nFonte: https://ww
+ w.coisasdaroca.com/feiras-agropecuarias/datas-expointer-2027.html
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

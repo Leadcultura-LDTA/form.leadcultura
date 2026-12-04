@@ -1,0 +1,132 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:06 Comercial Pecuario B2B 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Janelas de venda para revendas agropecuárias\, indústrias de
+  nutrição e saúde animal e distribuidores.
+BEGIN:VEVENT
+UID:e6a70361146ccb0acac60fd1407771d0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270227
+SUMMARY:Replanejamento orçamentário 2027 e metas de nutrição e sanidade
+  (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Indúst
+ rias de sal mineral/rações e distribuidores.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:477ac2ba7c4b94245e828c8eb2152636@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270416
+SUMMARY:Pré-compra de suplementos para a seca (negociação de volumes) (d
+ ata a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Revenda
+ s antecipam estoque de sal proteinado e proteico-energético.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db2de6d44b0110c312ab924a1a3c9247@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270516
+SUMMARY:Estocagem de insumos para a seca: sal mineral\, proteinados\, núcl
+ eos (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Pico de
+  reposição das revendas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ced656bef7b8e83b92618e063f3db62a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270409
+DTEND;VALUE=DATE:20270517
+SUMMARY:Janela de feiras pecuárias: ExpoLondrina\, ExpoZebu\, Expogrande\,
+  Fenasul (genética\, leilões) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Prospec
+ ção B2B e fechamento de contratos de genética e nutrição.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:14e58d47544baa9e40a579fd1c6b3d30@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Início da seca: giro alto de suplementos e vermífugos (data a con
+ firmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Revenda
+ s com alta demanda por proteinados.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7d3fc99fff545ddac38ae79af5f8fe9@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270916
+SUMMARY:Reposição da seca e campanhas de saúde animal (sanidade) (data a
+  confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Reposi
+ ção frequente\; campanhas de vermifugação e vacinas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8a7e1788add90c4d9f59550897c027c6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20271001
+SUMMARY:Pré-compra de sementes de pasto e fertilizantes para reforma (data
+  a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Revenda
+ s antecipam estoque para outubro.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81828a0e76034a9a2c6e6608256581a7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20271116
+SUMMARY:Janela de venda de sementes de forrageiras e adubos de pasto (data 
+ a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Pico de
+  reforma e plantio de pasto nas primeiras chuvas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2d1dcb33c74b6e9eef4d33f703338feb@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271216
+SUMMARY:Venda de insumos para IATF e estação de monta (hormônios\, sême
+ n\, protocolo) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Pecuár
+ ia de cria e reprodução.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ddc6e365c9ed33dbff5d6e3eb9651587@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271216
+SUMMARY:Planejamento orçamentário 2028 e revisão de portfólio (data a c
+ onfirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado no ciclo pecuário (calendário 05)\nObs.: Fechame
+ nto de metas anuais.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

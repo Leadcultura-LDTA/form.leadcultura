@@ -1,0 +1,156 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:03 Comercial B2F Agricola 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Campanhas de venda direta ao produtor: quando iniciar\, tipo d
+ e insumo por época e momento de assistência.
+BEGIN:VEVENT
+UID:6e9da09611294084563051e58a7d4cd3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270301
+SUMMARY:Campanha: sementes e fertilizantes para milho safrinha e sorgo (dat
+ a a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Insumo-ch
+ ave: sementes\, adubo de plantio e herbicida de pós.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f2bf680a0769e9ff49eb847bcbfd20aa@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Campanha: insumos de trigo e culturas de inverno (Sul e Sudeste) (d
+ ata a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Insumo-ch
+ ave: sementes\, fertilizante\, fungicida.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bf1d5d565f597fe0df8d916e2e5fa35b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270501
+SUMMARY:Assistência: análise de solo\, calagem e correção na entressafr
+ a de verão (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Momento d
+ e assistência técnica e venda de corretivos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:adcfe9ea0e847ddc0b5a43aceef71a29@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270426
+SUMMARY:Pré-Agrishow: campanhas de máquinas e financiamento (data a confi
+ rmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Gerar age
+ nda de leads para a feira.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:92d4fea6f180217f8c1a82cf0414ea89@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270601
+SUMMARY:Pós-Agrishow: fechamento de máquinas e implementos (data a confir
+ mar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Follow-up
+  de leads quentes em até 7 dias.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:acb1ca2dbb9164f235eef0eef558cd44@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Pré-venda de insumos safra 27/28 (antecipar compra e travar preço
+ ) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Insumo-ch
+ ave: fertilizantes e defensivos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fd0dc3770400f893c31e377868cf07c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270816
+SUMMARY:Fechamento de compra de fertilizantes e sementes (financiamento Pla
+ no Safra) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Custeio l
+ iberado\; negociar barter e prazos.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1f486677c8c9eb8c709589735d9975d5@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270916
+SUMMARY:Campanha: tratamento de sementes e dessecação pré-plantio (data 
+ a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Insumo-ch
+ ave: dessecante\, tratamento de sementes.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b60ed33e1c90177a06b1987f95549dd4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271201
+SUMMARY:Assistência no plantio: regulagem\, stand e manejo inicial (data a
+  confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Momento d
+ e visita técnica e reposição rápida.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:df9c62191fba55917757148ba48b8c63@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Campanha: herbicidas e inseticidas de pós-emergência (manejo de i
+ nício de ciclo) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Insumo-ch
+ ave: herbicida pós\, inseticida\, adubação foliar.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c37d1a0218a2beb9bf73f28cd9cf964c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20271216
+SUMMARY:Campanha de máquinas: pulverizadores\, plantadeiras e peças (cré
+ dito de investimento) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Aproveita
+ r fim de ano fiscal.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c7983233c07e81e7283db52606afbd7f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Campanha: fungicidas preventivos e programas de manejo (soja em V4-
+ R1) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Janela cr
+ ítica para programas fungicidas.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

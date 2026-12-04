@@ -1,0 +1,300 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:10 Datas Comemorativas Agro e Pecuaria 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Datas comemorativas da agricultura e da pecuária\, para pauta
+  de conteúdo e campanhas.
+BEGIN:VEVENT
+UID:b4b2ed19412f83640e7c379e9ead112a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270111
+DTEND;VALUE=DATE:20270112
+SUMMARY:Dia do Combate à Poluição por Agrotóxicos
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b25f8c02212d216c98c5db5916f50ced@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270116
+DTEND;VALUE=DATE:20270117
+SUMMARY:Dia dos Cortadores de Cana-de-açúcar
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:28068f951d6a36b58a929d713983c77a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270322
+DTEND;VALUE=DATE:20270323
+SUMMARY:Dia Mundial da Água (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Calendário O
+ NU (conhecimento geral\, confirmar)\nObs.: Datas fixas anuais\; 'Projeçã
+ o' = data de calendário geral não verificada em fonte oficial nesta pesq
+ uisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6f9277b06dfed40bfc9cb9e35217eb05@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270416
+SUMMARY:Dia Nacional da Conservação do Solo (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Conhecimento 
+ geral (confirmar)\nObs.: Datas fixas anuais\; 'Projeção' = data de calen
+ dário geral não verificada em fonte oficial nesta pesquisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba189a6043ff73571c943532009e1065@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270505
+DTEND;VALUE=DATE:20270506
+SUMMARY:Dia do Campo
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d80ab2ea1f55cc52a71464788362ed35@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270510
+DTEND;VALUE=DATE:20270511
+SUMMARY:Dia Mundial do Frango
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b42e3d689e896a0166d2da71d5d1fdd@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270513
+DTEND;VALUE=DATE:20270514
+SUMMARY:Dia do Zootecnista
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://cnabr
+ asil.org.br/noticias/zootecnistas-contribuem-para-o-bom-desempenho-da-pecu
+ aria-brasileira
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8058cf7d59d0f21d18ad09181ab28338@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270524
+DTEND;VALUE=DATE:20270525
+SUMMARY:Dia Nacional do Milho e Dia Nacional do Café
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://revis
+ tacultivar.com.br/noticias/leis-instituem-datas-comemorativas-ligadas-a-ag
+ ricultura
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bba606e969e18d360701d5d8d9863d34@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270602
+SUMMARY:Dia Mundial do Leite (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Conhecimento 
+ geral (confirmar)\nObs.: Datas fixas anuais\; 'Projeção' = data de calen
+ dário geral não verificada em fonte oficial nesta pesquisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8156a908d6e67b1f4afbb1ca30db9018@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270605
+DTEND;VALUE=DATE:20270606
+SUMMARY:Dia Mundial do Meio Ambiente (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Calendário O
+ NU (conhecimento geral\, confirmar)\nObs.: Datas fixas anuais\; 'Projeçã
+ o' = data de calendário geral não verificada em fonte oficial nesta pesq
+ uisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c3dd72c179825928870e7e3b01122e95@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270620
+DTEND;VALUE=DATE:20270621
+SUMMARY:Dia do Revendedor
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://www.c
+ alendarr.com/brasil/dia-das-profissoes/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cad4a87aa94ce5fd871a57ac63dbe6e6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270703
+DTEND;VALUE=DATE:20270704
+SUMMARY:Dia Internacional do Cooperativismo (1º sábado de julho) (data a 
+ confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Conhecimento 
+ geral (confirmar)\nObs.: Datas fixas anuais\; 'Projeção' = data de calen
+ dário geral não verificada em fonte oficial nesta pesquisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45eb1a980b4dc9f9fe1d26c3433cbee3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270724
+DTEND;VALUE=DATE:20270725
+SUMMARY:Dia Nacional do Suinocultor
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9ba8a50cebdffb433bbed5c10c258ce2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270725
+DTEND;VALUE=DATE:20270726
+SUMMARY:Dia Internacional da Agricultura Familiar
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5faf1f3c1201227d7cee1ccbca5a1816@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270728
+DTEND;VALUE=DATE:20270729
+SUMMARY:Dia do Agricultor
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fc60d2b715276bbdd9742e1b4231db4e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270805
+DTEND;VALUE=DATE:20270806
+SUMMARY:Dia Nacional da Vigilância Sanitária
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://revis
+ tacultivar.com.br/noticias/leis-instituem-datas-comemorativas-ligadas-a-ag
+ ricultura
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:908901c5d79f3e9c7d02fc56df8d2d10@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270828
+DTEND;VALUE=DATE:20270829
+SUMMARY:Dia da Avicultura
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e955fc755fdbc6fd473fcf96c5c4af3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270829
+DTEND;VALUE=DATE:20270830
+SUMMARY:Dia Nacional do Vaqueiro
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8824be5312ffee921267da04f4bb7c31@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270909
+DTEND;VALUE=DATE:20270910
+SUMMARY:Dia do Médico Veterinário
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bc3e276a06ebb3dc6e5b8f41ac119a1@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270911
+DTEND;VALUE=DATE:20270912
+SUMMARY:Dia Nacional do Cerrado
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a8faa414f1a43a4105221bd7b9500ba@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270913
+DTEND;VALUE=DATE:20270914
+SUMMARY:Dia do Agrônomo (data citada pelo governo de Goiás)
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1cdfabc5996ae1924006efab47d34c4c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270921
+DTEND;VALUE=DATE:20270922
+SUMMARY:Dia da Árvore (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Conhecimento 
+ geral (confirmar)\nObs.: Datas fixas anuais\; 'Projeção' = data de calen
+ dário geral não verificada em fonte oficial nesta pesquisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b59f5bd09e45bae657c8239921486d9e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271007
+DTEND;VALUE=DATE:20271008
+SUMMARY:Dia Mundial do Algodão
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://goias
+ .gov.br/agricultura/datas-comemorativas-do-setor-agropecuario/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a9c962a6b54addc7c45f4885e0fd32b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271012
+DTEND;VALUE=DATE:20271013
+SUMMARY:Dia do Engenheiro Agrônomo (data mais citada)
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://www.c
+ analrural.com.br/agricultura/dia-do-engenheiro-agronomo-profissao-e-essenc
+ ial-para-uma-agricultura-sustentavel/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:05fa7d361c1316ffe0801b46bf8a5c5c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271016
+DTEND;VALUE=DATE:20271017
+SUMMARY:Dia Mundial da Alimentação (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Calendário F
+ AO (conhecimento geral\, confirmar)\nObs.: Datas fixas anuais\; 'Projeçã
+ o' = data de calendário geral não verificada em fonte oficial nesta pesq
+ uisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5902fc5443f694a7c01bc08625978674@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271105
+DTEND;VALUE=DATE:20271106
+SUMMARY:Dia Nacional do Técnico Agrícola
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: https://revis
+ tacultivar.com.br/noticias/leis-instituem-datas-comemorativas-ligadas-a-ag
+ ricultura
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:09219f2fa0fd06e349a3fef0d27acc55@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271205
+DTEND;VALUE=DATE:20271206
+SUMMARY:Dia Mundial do Solo (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Calendário O
+ NU/FAO (conhecimento geral\, confirmar)\nObs.: Datas fixas anuais\; 'Proje
+ ção' = data de calendário geral não verificada em fonte oficial nesta 
+ pesquisa.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

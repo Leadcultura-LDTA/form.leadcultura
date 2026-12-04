@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:02 Comercial B2B Agricola 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Janelas de venda para revendas\, indústrias e lojas de máqui
+ nas. Modelo analítico derivado do ciclo agrícola e do Plano Safra.
+BEGIN:VEVENT
+UID:d5f7d1ec4e7447b427bd74f02f0001bf@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270104
+DTEND;VALUE=DATE:20270227
+SUMMARY:Replanejamento orçamentário e metas de 2027 (fechamento do ciclo 
+ 26/27) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Revendas 
+ e indústrias: revisar budget\, mix e metas após a colheita da soja.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:220b746b72195ff78b0056c14014c1aa@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Janela de venda: insumos para 2ª safra e trigo/inverno (reposiçã
+ o rápida) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Revendas 
+ com giro curto de estoque\; foco em sementes\, fungicidas e fertilizantes 
+ de cobertura.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4451912ca1356178f6f0f4d01389a6ed@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270501
+SUMMARY:Negociação de contratos de fornecimento 27/28 (volumes\, barter\,
+  bonificação) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Indústri
+ as fecham metas anuais com distribuidores.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:088fbb7bc6cac082577abdbb4a858626@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:Agrishow: janela B2B para lojas de máquinas e financiamento (data 
+ a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Pico de v
+ endas de máquinas e relacionamento com concessionárias.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f1d77c4401ae868f922c35cbf2d18580@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Pré-compra de fertilizantes e defensivos safra 27/28 (revendas) (d
+ ata a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Antecipa
+ ção de compras para travar preço e logística.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d172133796bafb65c2d2f1a7ff8159b4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270716
+SUMMARY:Plano Safra 27/28: anúncio e liberação de crédito (data a confi
+ rmar) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Referênc
+ ia: Plano Safra 26/27 foi lançado em 30/06/2026 e vigora de 01/07/2026 a 
+ 30/06/2027.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:10b2d5c0e326ce89b8aee74c64349abe@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270901
+SUMMARY:Reposição de estoque nas revendas para o pico do plantio de soja 
+ (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Recebimen
+ to de fertilizantes e sementes\; capital de giro apertado.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e9039fe8a7a0b29094cfed69f335a0b2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20271001
+SUMMARY:Janela de venda de defensivos de início de ciclo e tratamento de s
+ ementes (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Pico de p
+ edidos das revendas às indústrias.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2fa628d46eef4af4fb4f00f7db42cf48@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271101
+SUMMARY:Reposição fina durante o plantio e campanhas de metas semestrais 
+ (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Revendas 
+ repõem rupturas\; indústrias aceleram campanhas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:078f5dff20d418f106a02e79604e1465@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271201
+SUMMARY:Fechamento de metas anuais e campanhas de fim de ano (bonificaçõe
+ s) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Indústri
+ as pressionam sell-in para bater meta.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:888bdacf05666b8dfb627a58abb029a4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20271216
+SUMMARY:Planejamento orçamentário 2028 e revisão de portfólio (data a c
+ onfirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Janela pa
+ ra propostas de parceria e contratos do ano seguinte.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a442f134ce5a2301f2f0844545b4d8e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Janela de venda de máquinas (fim de ano fiscal e crédito de inves
+ timento) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Brasil\nFonte: Modelo analí
+ tico CHA/Claude baseado nos calendários 01 e Plano Safra\nObs.: Lojas de 
+ máquinas: campanhas de encerramento de ano.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

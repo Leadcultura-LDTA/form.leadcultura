@@ -1,0 +1,2016 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:01 Janelas de manejo - 20 culturas 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Janelas de plantio e colheita por cultura e região (Sul\, Sud
+ este\, Centro-Oeste\, Norte\, Nordeste). Datas aproximadas por região: co
+ nfirmar no ZARC por município.
+BEGIN:VEVENT
+UID:29e1f29cf93bc1852e2840ee4a6a0396@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Algodão - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02562ab4cb649472f3c8acd01afea855@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Algodão - Plantio (após soja) (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ada3141bf58665946cc4a290f0aeebb@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:El Niño: período crítico Centro-Oeste (nov/26 a jan/27) [Centro-
+ Oeste]
+DESCRIPTION:Status: Confirmado\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  - orientações El Niño (resumo Canal Rural)\nObs.: Atenção à chuva i
+ rregular na soja em enchimento de grãos e no plantio da 2ª safra.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d0a2a56fd6a28c4631b8e91eaf2b18e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270216
+SUMMARY:Feijão - Colheita 1ª safra (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b09816fbd9c1349dd28f1b82c13acea3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270301
+SUMMARY:Arroz - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2b4de18b24e9acca9daaa3a17aea4b41@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270301
+SUMMARY:El Niño: rios em queda (fim de 2026 e início de 2027) [Norte]
+DESCRIPTION:Status: Confirmado\nLocal/região: Norte\nFonte: Embrapa - orie
+ ntações El Niño (resumo Canal Rural)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3944bd05197c235a1b991c84c68edf89@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270316
+SUMMARY:Uva - Colheita (SP/MG) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee9d706b494770ceebd8e84b35e7dc7c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:Banana - Adubação nas águas (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4cff4742a90ab697d7d6ca58c1144fad@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:Banana - Colheita (pico verão) (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f6a2e792f8217e0147a7ccea5db71a59@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:Cana-de-açúcar - Colheita safra NE (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b7f2b00f06d8c5703eed8c5aba804e69@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:El Niño: início de 2027 crítico no semiárido [Nordeste]
+DESCRIPTION:Status: Confirmado\nLocal/região: Nordeste\nFonte: Embrapa - o
+ rientações El Niño (resumo Canal Rural)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:377da3e48b23fdcc3367a122df12223a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:Mandioca - Plantio (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:22ce528f9c469aff1fab5d2f8528884f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Banana - Colheita contínua (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4f22cfb3f3f8ad345fb7e8e57d93fdbd@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Banana - Colheita contínua (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d780cd9469bea748ba54cd6797e54360@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Banana - Colheita contínua (irrigado) (data a confirmar) [Nordeste
+ ]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d3475f051a62e966d5dab0e3b32f5fd@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Laranja (citros) - Controle de greening/psilídeo (monitoramento) (
+ data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:687acb5ac84027223117de1e9ad79bac@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Uva - Colheita (Vale do São Francisco) (data a confirmar) [Nordest
+ e]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:86e4a7e757653a18f56f10b26300fd16@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270102
+DTEND;VALUE=DATE:20270103
+SUMMARY:Soja - encerra semeadura (GO) [GO]
+DESCRIPTION:Status: Confirmado\nLocal/região: GO\nFonte: Portaria SDA/MAPA
+  nº 1.579\, de 09/04/2026 (calendário de semeadura da soja 2026/27)\nObs
+ .: Datas do ciclo 2026/27 que caem em 2027. Soja 27/28: portaria ainda nã
+ o publicada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a5b5ce26e52e0fef43358a0cea8dae0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Soja - encerra semeadura (AC) [AC (Norte)]
+DESCRIPTION:Status: Confirmado\nLocal/região: AC (Norte)\nFonte: Portaria 
+ SDA/MAPA nº 1.579\, de 09/04/2026 (calendário de semeadura da soja 2026/
+ 27)\nObs.: Datas do ciclo 2026/27 que caem em 2027. Soja 27/28: portaria a
+ inda não publicada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ebf3b603448b54e40795bb8d08d633c3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270108
+DTEND;VALUE=DATE:20270109
+SUMMARY:Soja - encerra semeadura (MG) [MG]
+DESCRIPTION:Status: Confirmado\nLocal/região: MG\nFonte: Portaria SDA/MAPA
+  nº 1.579\, de 09/04/2026 (calendário de semeadura da soja 2026/27)\nObs
+ .: Datas do ciclo 2026/27 que caem em 2027. Soja 27/28: portaria ainda nã
+ o publicada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0b8e1183ef624f758a2fc0dd100b616@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270301
+SUMMARY:Feijão - Plantio 2ª safra (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e135eb512e7b095fb9cf9c6811d5b884@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270110
+DTEND;VALUE=DATE:20270301
+SUMMARY:Milho 2ª safra - Plantio (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6a4327905df86d38b4962bf2ea62cd80@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270316
+SUMMARY:Feijão - Plantio (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e21b0eb13e413303603a94e4cc88222@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270316
+SUMMARY:Feijão - Plantio 2ª safra (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f9f549ebb74663151c9ac5782f3c5ee2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270316
+SUMMARY:Feijão - Plantio 2ª safra (seca) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:004e1a200ece9ed33f860763bd966b2c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270316
+SUMMARY:Milho 2ª safra - Plantio (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aba7e9cdd174faa9dcc8689c6db268e0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270316
+SUMMARY:Milho 2ª safra - Plantio (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:159d9827da8472105d13db3c1474839e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270401
+SUMMARY:Sorgo - Colheita (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f5fcb32c71de1e2922569112863feaa1@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270401
+SUMMARY:Uva - Colheita (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:427051d913aa018e5336681d1b0618dd@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270416
+SUMMARY:Cana-de-açúcar - Plantio cana de ano e meio (data a confirmar) [S
+ udeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3f08aea5dd7936cea6ef719f78c64354@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270416
+SUMMARY:Cana-de-açúcar - Plantio cana de ano e meio (data a confirmar) [C
+ entro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02affb09f8d7fb7e62407ee6a697b0fd@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270501
+SUMMARY:Milho 1ª safra - Colheita 26/27 (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2676d94064102644300ec68d97bd3665@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270501
+SUMMARY:Soja - Colheita 26/27 (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ddd59ad23d92053f37562e51e62da62@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270115
+DTEND;VALUE=DATE:20270501
+SUMMARY:Soja - Colheita 26/27 (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e59e012e13aec81c886cbf968d6561cf@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270118
+DTEND;VALUE=DATE:20270131
+SUMMARY:SENAR: matrículas de cursos técnicos gratuitos 2027 [Brasil]
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: SENAR (levant
+ amento anterior da sessão)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8fa1a6bb6c52c3c859b4d14667c1656f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270121
+SUMMARY:Soja - encerra semeadura (PR Região 1) [PR]
+DESCRIPTION:Status: Confirmado\nLocal/região: PR\nFonte: Portaria SDA/MAPA
+  nº 1.579\, de 09/04/2026 (calendário de semeadura da soja 2026/27)\nObs
+ .: Datas do ciclo 2026/27 que caem em 2027. Soja 27/28: portaria ainda nã
+ o publicada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:74e00cf0669feffbee692fe4b7771523@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270311
+SUMMARY:Milho 2ª safra - Plantio (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:224e6a48943097055860d2fe5603f696@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270316
+SUMMARY:Sorgo - Plantio safrinha (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:57e39da91b1cdfce8cc1f111afc4ef2d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270120
+DTEND;VALUE=DATE:20270316
+SUMMARY:Sorgo - Plantio safrinha (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6e52c495aecbab9f855a7c70af2bb9d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270316
+SUMMARY:Amendoim - Plantio da seca (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b47fe20e16459dbd17866ae6e624ddde@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Amendoim - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8efed67ca0d9bfd196689447145f4a89@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Amendoim - Colheita das águas (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7464eda7101af301406367ee0730fc9c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Batata - Plantio da seca (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4ef1e5139cd251df6b4b260464736ec6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Batata - Plantio safra da seca (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:fde4c2fcbd9da5a478a227bc9cf65496@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Tomate - Plantio mesa (ciclo 1) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:effe5d483b22af3ac0d5540f680da509@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270416
+SUMMARY:Feijão - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:94a7bc40d1eb8bb70b4885d9ed734c0f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270416
+SUMMARY:Milho 2ª safra - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ce9c60725fbf9416eb1802848344b7ab@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270416
+SUMMARY:Sorgo - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:776a42d523416dad5caebae374bd7a88@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270501
+SUMMARY:Arroz - Colheita sequeiro (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8d22c11d39bb4d904cb0359b63cb1ad0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270501
+SUMMARY:Milho 1ª safra - Colheita 26/27 (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d0d34c04af6fcf2c6ab2d42e29a20408@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270501
+SUMMARY:Milho 1ª safra - Colheita 26/27 (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c90263c9c93a98adeee87070b078714f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270516
+SUMMARY:Soja - Colheita 26/27 (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a75cf7f53b1732777cbca621fd031cf2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270601
+SUMMARY:Banana - Adubação nas águas (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c4de22cd306d12ac87523ba71aebb4ed@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270601
+SUMMARY:Soja - Colheita 26/27 (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6b6edd425d86983f236071d3ca699c48@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270601
+SUMMARY:Soja - calendário de semeadura (CE) [CE (Nordeste)]
+DESCRIPTION:Status: Confirmado\nLocal/região: CE (Nordeste)\nFonte: Portar
+ ia SDA/MAPA nº 1.579\, de 09/04/2026 (calendário de semeadura da soja 20
+ 26/27)\nObs.: Datas do ciclo 2026/27 que caem em 2027. Soja 27/28: portari
+ a ainda não publicada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ad3b716f24d4833176013471f49a51b0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270216
+SUMMARY:SENAR: início das aulas dos cursos técnicos [Brasil]
+DESCRIPTION:Status: Confirmado\nLocal/região: Brasil\nFonte: SENAR (levant
+ amento anterior da sessão)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5b463611c0e6d16048e0048bb3230dea@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270501
+SUMMARY:Arroz - Colheita irrigado (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a7f295d7c8bf437f9bc0e1fac922321b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270501
+SUMMARY:Trigo - Plantio sequeiro (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:288d7a7f3e553df85fb2531430fc3c93@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270501
+SUMMARY:Trigo - Plantio sequeiro (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:61884d69fd235ac8ad7cc81e6c56e7c5@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270215
+DTEND;VALUE=DATE:20270516
+SUMMARY:Arroz - Colheita (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7ecc0d377e948605063dac5b7051ffc5@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270501
+SUMMARY:Aveia - Plantio safrinha (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c0e66a847e12d4874bcb73871ae40a7e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270601
+SUMMARY:Milho 1ª safra - Colheita 26/27 (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9a2d8edc1be8a3ef6099fc7ea0876034@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270609
+SUMMARY:Soja - calendário de semeadura (AP) [AP (Norte)]
+DESCRIPTION:Status: Confirmado\nLocal/região: AP (Norte)\nFonte: Portaria 
+ SDA/MAPA nº 1.579\, de 09/04/2026 (calendário de semeadura da soja 2026/
+ 27)\nObs.: Datas do ciclo 2026/27 que caem em 2027. Soja 27/28: portaria a
+ inda não publicada.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5de65a9e704a752268e26ada2aedb2d6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270616
+SUMMARY:Soja - Colheita 26/27 (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f160e917e39f8fc365dc27ee8fbf722f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270701
+SUMMARY:Batata - Plantio irrigado (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:55fcb53eea357436089667da746f7c45@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270701
+SUMMARY:Mandioca - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3ab3b1cd67124e9b728b84dc27658e29@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270516
+SUMMARY:Aveia - Plantio (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ee801dc17bb0e5be61de0808c41ee31d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270315
+DTEND;VALUE=DATE:20270701
+SUMMARY:Milho 1ª safra - Colheita 26/27 (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:43215b848a8210b07b96266e696ca467@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270601
+SUMMARY:Amendoim - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:33b529df6995facbf1285fa320c89c09@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:Arroz - Colheita (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58661d0eebaf8629e7ae346a0e7c1cef@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270701
+SUMMARY:Tomate - Plantio industrial (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aa8ab6ea11f7617fe6f4233633d7f37d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270801
+SUMMARY:Batata - Plantio (Chapada\, BA) (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1b4a15b77a9b747322653ea1b8807c80@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270801
+SUMMARY:Café - Colheita conilon (RO) (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0ab64aed210c2fcad2c2d411648bcd4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270901
+SUMMARY:Tomate - Plantio irrigado (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46f71e38d2f19490c24be6bf1003b185@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20271001
+SUMMARY:Cacau - Colheita principal (PA) (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8462502aac762d86d55b1ef15b0702de@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20271201
+SUMMARY:Cana-de-açúcar - Colheita (Centro-Sul) (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:509c232171b13e7b829d27eacd5e09be@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20271201
+SUMMARY:Cana-de-açúcar - Colheita (Centro-Sul) (data a confirmar) [Sudest
+ e]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ee92631340516d7a4ce41f21d6e5e89@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20271201
+SUMMARY:Cana-de-açúcar - Colheita (Centro-Sul) (data a confirmar) [Centro
+ -Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca9dd9bc48d8f730463486339a72bf73@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270601
+SUMMARY:Feijão - Colheita 2ª safra (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18f8b5b198687c1de5ed5e2599b5699a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270701
+SUMMARY:Algodão - Colheita (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:646005129d70619923f0e279b53e5df2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270701
+SUMMARY:Aveia - Plantio (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aae1cf6302f1ff2804211cbebb16130d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270701
+SUMMARY:Feijão - Colheita (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cd351562e9936dc50f8a8bc3850c85c4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270701
+SUMMARY:Feijão - Colheita 2ª safra (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d58f0c604e7d0b088d0ff2e968837ff@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270701
+SUMMARY:Feijão - Colheita 2ª safra (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7beea9651477520295797f975d3e5bd0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270801
+SUMMARY:Algodão - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2337af7bc21b8d8746973e5b32cf873b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Batata - Colheita da seca (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4a4867006e44c94876ef38ce353bfe16@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Cevada - Plantio irrigado (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c8ab2c3165a0087d8616d866bc97012a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Cevada - Plantio irrigado (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d22381ebf09fb55d9b06139faa198021@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Trigo - Plantio irrigado (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ca50f8ec7897c95ee0ba7bcd69b669d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270716
+SUMMARY:Batata - Plantio de inverno (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d14040debf72eda4e9f59c12dd71de76@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270716
+SUMMARY:Feijão - Plantio 3ª safra irrigada (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:36082bb60215a07d25050b48b62f2856@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270716
+SUMMARY:Feijão - Plantio 3ª safra irrigada (data a confirmar) [Centro-Oes
+ te]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a0ed62b4d11319d93874108a2789d0f0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270716
+SUMMARY:Trigo - Plantio (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3d626191e35c9de3cdd1cd6eedb0060a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270801
+SUMMARY:Feijão - Colheita (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bedfae40e132bfdf4ff11b7d9b59bfb2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270901
+SUMMARY:Cacau - Colheita temporã (BA) (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d9f4908c24d21d0d206cd1da840aa18d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20271001
+SUMMARY:Café - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:82cb3269bfcbb5f9aac02f334f2425ac@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20271001
+SUMMARY:Café - Colheita (BA) (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e29e5dbaefe4030f60b70b75b3ab3aeb@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20280101
+SUMMARY:Laranja (citros) - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:281950aae59374caf9a19333e901f3e4@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270716
+SUMMARY:Batata - Colheita da seca (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:02e6ef93eb5927a626257f1689fa7e5a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270716
+SUMMARY:Cevada - Plantio (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1330334f487c748011429806fede9f5@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270901
+SUMMARY:Algodão - Colheita (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4774fde43666d7fb6f6f2366fef76a3e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270901
+SUMMARY:Café - Colheita (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:9d0ba700410e984ce2023d63b67fb3f9@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270801
+SUMMARY:Amendoim - Colheita da seca (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a65452549e3eea6da53cd96ae62d4129@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270816
+SUMMARY:Milho 2ª safra - Colheita (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:47fc40c445c4f628135c934f6a4ccf90@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270901
+SUMMARY:Milho 2ª safra - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6792e5e5e1ee6ff9d1e517688dc79010@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270916
+SUMMARY:Algodão - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ef88841ef4b33db10632796d995fb469@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270901
+SUMMARY:Milho 2ª safra - Colheita (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a4aaa35daa37661148b02717f7e6db4a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270901
+SUMMARY:Milho 2ª safra - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:077a8c36dc54f3f61a2c6e12cf5f2e29@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270901
+SUMMARY:Sorgo - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:51efca3e93cb7025613cd06e485cfebd@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270901
+SUMMARY:Sorgo - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6755c930600e3659bf278791a754ad72@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270901
+SUMMARY:Sorgo - Colheita (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6808426ad85c3122c5de45f3fd80539@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20270901
+SUMMARY:Trigo - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:80a3be585e5bd7f54eb5278bc7ac8041@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20271001
+SUMMARY:Batata - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:91720e853ee1d36e439dd21e2d335c7a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20271001
+SUMMARY:Trigo - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ffb97d4a67cbcd7d0674c4eb19c5cfc9@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270901
+SUMMARY:Aveia - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d76fa1100fb3a2f3dfea11cbb8b9f31@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20270901
+SUMMARY:Uva - Poda de inverno (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4c15be52024ab74dce9ca1d8d0dc4ef6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271001
+SUMMARY:Milho 2ª safra - Colheita (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7232fd2833a1d26599c5b3162439b28f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270701
+DTEND;VALUE=DATE:20271016
+SUMMARY:Tomate - Colheita industrial (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ff9f4f8cee53453ad0f14d58af2745a3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270715
+DTEND;VALUE=DATE:20270916
+SUMMARY:Aveia - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5ed3485f3dfe6e32c145de147b12c347@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20271001
+SUMMARY:Amendoim - Colheita (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:46562270952a512e949032fa70a88015@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20271001
+SUMMARY:Tomate - Plantio mesa (ciclo 2) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3fafe7e79e880914aebd9ed32d91d7aa@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20271016
+SUMMARY:Feijão - Colheita 3ª safra (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:01e04c0895989044caee62846b9c3890@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20271101
+SUMMARY:Batata - Plantio das águas (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0ecaa0ce901244126a4aa2a3df8d012@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20271101
+SUMMARY:Batata - Plantio safra das águas (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f3e14c41ac027b56a564df3ea061209@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20271016
+SUMMARY:Feijão - Colheita 3ª safra (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4d506068ea1c49322f3b1d35ecb752c8@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20271016
+SUMMARY:Laranja (citros) - Florada (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:efc7f9a4983e4bfa083823b62ee58453@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270815
+DTEND;VALUE=DATE:20271101
+SUMMARY:Feijão - Plantio 1ª safra 27/28 (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dba5bf773de95d9c45cf202c55bb6c84@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271101
+SUMMARY:Cevada - Colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f07e0aff0372fb8cb925706d16488c47@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271101
+SUMMARY:Cevada - Colheita (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:052d74b7847a848ef07f7f900b7d1830@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271101
+SUMMARY:Feijão - Plantio 1ª safra 27/28 (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b0744c86ebe750e1e8034e444dba1369@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271101
+SUMMARY:Mandioca - Plantio (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5d6b4e0fa14f7e684291719069e4d0c7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271116
+SUMMARY:Cana-de-açúcar - Plantio cana de ano (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:85486c56dc214db92b99cab3850cda14@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271116
+SUMMARY:Cana-de-açúcar - Plantio cana de ano (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c68d07db5e9aa32379d636679ef8d91@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20271216
+SUMMARY:Milho 1ª safra - Plantio 27/28 (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32b1cef007de87d685405e8909793336@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20280101
+SUMMARY:Cacau - Colheita principal (BA) (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:177205b6a4bfc794fd5006425e1ed730@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20280101
+SUMMARY:Cana-de-açúcar - Colheita safra NE (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2fd6c7061065186953a03819296a0c7b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270901
+DTEND;VALUE=DATE:20280101
+SUMMARY:El Niño: chuva excessiva set a dez (Sul) [Sul]
+DESCRIPTION:Status: Confirmado\nLocal/região: Sul\nFonte: Embrapa - orient
+ ações El Niño (resumo Canal Rural)\nObs.: Refere-se ao ciclo 2026\; usa
+ r como referência de risco para 2027.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1441bcd91e044d8470938c04cea10942@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20271101
+SUMMARY:Café - Florada (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e0556c408a32a645a6aee06c71645a85@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20271201
+SUMMARY:Arroz - Plantio irrigado 27/28 (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d6f2a5ea3b275ae6a92934186af1dc0c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20271201
+SUMMARY:Aveia - Colheita grão (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c438305e73932bd4f54b30655704ccca@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20271201
+SUMMARY:Sorgo - Plantio (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:77e5fa02e66f71d7b4eead048ccc984b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20271216
+SUMMARY:Trigo - Colheita (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d1480f885596a45f58084b1881b6d383@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20280101
+SUMMARY:Soja - Plantio 27/28 (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:feab5eac16218c27998b9b3ee11eb156@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270920
+DTEND;VALUE=DATE:20280101
+SUMMARY:Soja - Plantio 27/28 (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:18e9cb89335a2dfa7b4da407b2be9b4c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271201
+SUMMARY:Amendoim - Plantio (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6484149930c5332c6e0dc5470da130d1@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271201
+SUMMARY:Amendoim - Plantio das águas 27/28 (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:781a878411c0209578f4f04504406b83@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271201
+SUMMARY:Café - Poda e tratos pós-colheita (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3bbdfa181e9c0176f704eb95cb737feb@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271201
+SUMMARY:Milho 1ª safra - Plantio 27/28 (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d0ed59d7474326c18157d30ea5fe7e7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271216
+SUMMARY:Cevada - Colheita (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ccd0de4940128c4d32e2220dbe1ee09e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271216
+SUMMARY:Mandioca - Plantio (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8366a8f5ef7a78d00bc11acf6b10635e@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271216
+SUMMARY:Mandioca - Plantio (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2f3cb9bc2e52371d5dccba5c345b59ab@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20271216
+SUMMARY:Milho 1ª safra - Plantio 27/28 (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b63802a42ab84dfdf235fbc6c90dd748@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271001
+DTEND;VALUE=DATE:20280101
+SUMMARY:Soja - Plantio 27/28 (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:16892374aa47070b93cd6191360f8e77@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271201
+SUMMARY:Algodão - Plantio 27/28 (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b35ad8f5d299077eec597c90244b9f32@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271216
+SUMMARY:Algodão - Plantio 27/28 (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:45eb25d31a72bd59d5a68f0e2a4a0cc7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271216
+SUMMARY:Arroz - Plantio 27/28 (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:728070c7a01468fa22fd42eb52b3d9d0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Soja - Plantio 27/28 (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e1974d385680e9cc363816a248eaedac@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Arroz - Plantio 27/28 (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4127389a7f5ca393dd92ee600eaac5a5@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Batata - Colheita das águas (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: ZARC/MAPA e Embr
+ apa (consultar SISZARC por município e cultivar)\nObs.: Janela aproximada
+  de referência regional\; o ZARC define a janela oficial por município/c
+ ultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7e16177ee035f3fa7deb6f266112964d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Milho 1ª safra - Plantio 27/28 (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0d29372a3939eb0fcfa71d2b409655cc@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Soja - Plantio 27/28 (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b881970275793a4166de176391719cbe@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20280101
+SUMMARY:Milho 1ª safra - Plantio 27/28 (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:204741e10ada3384ffe2f3e896ad4cd8@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Algodão - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a5e3af53e787d2b37ac31631c295c43d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Algodão - Plantio 27/28 (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: ZARC/MA
+ PA e Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela a
+ proximada de referência regional\; o ZARC define a janela oficial por mun
+ icípio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c922e48880a5f918a4a0122a7c220982@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Mandioca - Plantio (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: ZARC/MAPA e Em
+ brapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxima
+ da de referência regional\; o ZARC define a janela oficial por município
+ /cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:97758a26c1781db081c06a13639a44c0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Uva - Colheita (SP/MG) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: ZARC/MAPA e 
+ Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aproxi
+ mada de referência regional\; o ZARC define a janela oficial por municíp
+ io/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e3e2f1357e68b173e8669af587f70b0@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271215
+DTEND;VALUE=DATE:20280101
+SUMMARY:Arroz - Plantio (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: ZARC/MAPA e
+  Embrapa (consultar SISZARC por município e cultivar)\nObs.: Janela aprox
+ imada de referência regional\; o ZARC define a janela oficial por municí
+ pio/cultivar/solo.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

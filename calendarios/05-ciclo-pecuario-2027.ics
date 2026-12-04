@@ -1,0 +1,611 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:05 Ciclo Pecuario 2027 por regiao
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Águas\, seca\, plantio e reforma de pasto\, diferimento\, sup
+ lementação\, estação de monta e manejo sanitário por região. Referê
+ ncia geral: confirmar com a agência estadual de defesa.
+BEGIN:VEVENT
+UID:4207e2775cee370cbaaaa3ba6bfe6c52@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:El Niño: atenção ao período crítico (nov/26 a jan/27) no Centr
+ o-Oeste [Centro-Oeste]
+DESCRIPTION:Status: Confirmado\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  - orientações El Niño (resumo Canal Rural)\nObs.: Risco de veranico e 
+ pior formação de pasto no início das águas.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:bddc6cdfcabd6e447ae2bda47e15d4c3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Estação de monta (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:cc4726d68760b1dfa5d07f585154a37c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Estação de monta / IATF (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a3aa9ba95d92f81f2dc8458930726d6d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Estação de monta / IATF (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:445910c06862fe8bf5f97b6883ca55e7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270201
+SUMMARY:Plantio e reforma de pasto (início das chuvas) (data a confirmar) 
+ [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ba25afd61fdcf283785fdeb09e0eff77@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270301
+SUMMARY:Estação de monta (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5a3d4728e86e0f7e61402d52e90d0df5@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270316
+SUMMARY:Estação de monta / IATF (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7d88c07d16c0859ad99cfb2e95cd5802@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:El Niño: início de 2027 crítico no semiárido (reserva alimentar
+ ) [Nordeste]
+DESCRIPTION:Status: Confirmado\nLocal/região: Nordeste\nFonte: Embrapa - o
+ rientações El Niño (resumo Canal Rural)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:130a9e191dd9d465983a04678739f069@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270401
+SUMMARY:Pastagem de verão (tropical) (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:81c46521fdaa95a29bd582bd7edb9fb2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270416
+SUMMARY:Período das águas (chuva) (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:dbadbcbb7ecdc8dc8d075bce1a8c9847@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270416
+SUMMARY:Período das águas (chuva) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:814079f442765dfa7b0de3a80840ba81@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270101
+DTEND;VALUE=DATE:20270516
+SUMMARY:Período chuvoso (águas) (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a3fa473f8f3248e3b90918bb8cd3481@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Diferimento de pastagem (vedação) (data a confirmar) [Centro-Oest
+ e]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5686ba28fe24f27583fc5e1e9b8e6538@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270401
+SUMMARY:Diferimento de pastagem (vedação) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:591857f2391fd636003cd41b0fb92968@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270501
+SUMMARY:Plantio de pasto e palma/forrageiras (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:db6aabd85a42bf4ce2139475a82519cb@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270201
+DTEND;VALUE=DATE:20270601
+SUMMARY:Período de chuvas (semiárido) (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:c6f6b032c8e19349751adf3642dc969a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270301
+DTEND;VALUE=DATE:20270601
+SUMMARY:Manejo de reserva alimentar (feno/silagem) (data a confirmar) [Nord
+ este]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a722f52f76fe0ac9f12ac90c3be216b6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270616
+SUMMARY:Plantio de pastagem de inverno (aveia/azevém) (data a confirmar) [
+ Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1e39af85b1c3d7601a8e6b053790b61b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270401
+DTEND;VALUE=DATE:20270901
+SUMMARY:Período de chuvas (litoral leste) (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:28455f9359b529b35359a8fbe89a6a8a@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270701
+SUMMARY:Desmama e saída de bezerros (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:ca7d5bb4a1830930e0dff98a12344952@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270415
+DTEND;VALUE=DATE:20270701
+SUMMARY:Desmama e saída de bezerros (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:91b5aa6dd785622d4ee22801a90a2a0c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Controle estratégico de endo/ectoparasitas (início da seca) (data
+  a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:153c794542b87b02942c6863d650a667@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20270701
+SUMMARY:Controle estratégico de endo/ectoparasitas (início da seca) (data
+  a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1d68360f215a928b050883f7bf84507d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20271001
+SUMMARY:Seca (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2a98b024ef52752ff692660796c1ff44@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270501
+DTEND;VALUE=DATE:20271001
+SUMMARY:Seca (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:6873c2b75c930bd231b34514bd36d189@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20270701
+SUMMARY:Controle estratégico de parasitas (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f19f85b0281df437211b5c26d950e10d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20271016
+SUMMARY:Suplementação (sal proteinado/proteico-energético) (data a confi
+ rmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:af0bc7b7d2e59be43d28d8156c46845d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270515
+DTEND;VALUE=DATE:20271016
+SUMMARY:Suplementação (volumoso/silagem e sal proteinado) (data a confirm
+ ar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:1ac389c6beb2653d68c7ef35e45ef6c6@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270916
+SUMMARY:Pastagem de inverno (frio e geadas) (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:2e158b817f4966a3588cb19784cae47f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20270916
+SUMMARY:Suplementação de inverno (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8ecb806bf8482fc6fdbec27af5dc8227@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20271101
+SUMMARY:Menos chuvas / seca (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:7796075dee08309b2d7a9c11264b436d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20280101
+SUMMARY:Seca (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23c17f7f9740610a096bad56e43c5477@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270601
+DTEND;VALUE=DATE:20280101
+SUMMARY:Suplementação (palma\, silagem\, concentrado) (data a confirmar) 
+ [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:780fb7f5c83bb9e73d8418f48bce454f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270615
+DTEND;VALUE=DATE:20271101
+SUMMARY:Suplementação na seca (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4355c71b170eb65e8240c0ccd969be8c@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270915
+DTEND;VALUE=DATE:20271201
+SUMMARY:Plantio de pasto tropical (verão) (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:963ef6231708ac326ab222c152dece72@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271216
+SUMMARY:Plantio de pasto (início das águas) (data a confirmar) [Centro-Oe
+ ste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:abfd3d751a1f44364281872d2cc0cc24@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20271216
+SUMMARY:Plantio de pasto (início das águas) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:e6439680d31e2420a23169d4511aa0ef@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Pastagem de verão (tropical) (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:a37e31268c186833d5d1a9e98aacda17@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Período das águas (chuva) (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f30f3dae341e06bae18ecf9e3d9541bc@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Período das águas (chuva) (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:4dcfca3c264265bb8653d59cdc501929@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Reforma e adubação de pastagens (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:d5a123d1e7f842c661fb0543ea932f25@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271015
+DTEND;VALUE=DATE:20280101
+SUMMARY:Reforma e adubação de pastagens (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:15245ef8d03ea39abc08d1632615bdae@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Estação de monta (data a confirmar) [Sul]
+DESCRIPTION:Status: Projeção\nLocal/região: Sul\nFonte: Embrapa Gado de 
+ Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típico 
+ por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendário
+  sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:58af7a2bb8236e274c7cebf1a4e364e7@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Estação de monta / IATF (data a confirmar) [Centro-Oeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Centro-Oeste\nFonte: Embrapa
+  Gado de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo
+  típico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao ca
+ lendário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:88874bc39700127cf1591e44f5043cfd@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Estação de monta / IATF (data a confirmar) [Sudeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Sudeste\nFonte: Embrapa Gado
+  de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típ
+ ico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3e29c7b75bfa98c3f2ac7eab31ea9c48@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271101
+DTEND;VALUE=DATE:20280101
+SUMMARY:Plantio e reforma de pasto (início das chuvas) (data a confirmar) 
+ [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:3df109445aec1529679bcb264709ea4f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271115
+DTEND;VALUE=DATE:20280101
+SUMMARY:Período chuvoso (águas) (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:23058828627954b51b6b1a82cfc83fb1@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Estação de monta (data a confirmar) [Nordeste]
+DESCRIPTION:Status: Projeção\nLocal/região: Nordeste\nFonte: Embrapa Gad
+ o de Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo tí
+ pico por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calend
+ ário sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f619e73d56d97c5b5b5b20ed0ea006e2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271201
+DTEND;VALUE=DATE:20280101
+SUMMARY:Estação de monta / IATF (data a confirmar) [Norte]
+DESCRIPTION:Status: Projeção\nLocal/região: Norte\nFonte: Embrapa Gado d
+ e Corte/Gado de Leite e boas práticas de manejo de pastagem (ciclo típic
+ o por região)\nObs.: Ciclo típico\; ajustar ao microclima e ao calendár
+ io sanitário oficial da UF.
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR

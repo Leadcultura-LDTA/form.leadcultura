@@ -1,0 +1,158 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Leadcultura//Pack Calendarios Agro 2027//PT-BR
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:09 Eventos B2B do Agro 2027
+X-WR-TIMEZONE:America/Sao_Paulo
+REFRESH-INTERVAL;VALUE=DURATION:P1D
+X-PUBLISHED-TTL:P1D
+X-WR-CALDESC:Eventos focados em empresas: marketing\, vendas\, crédito\, d
+ istribuição\, tecnologia e feiras de negócios.
+BEGIN:VEVENT
+UID:6db5d4ea5098c67d19b6c09bb88fdcb2@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270117
+DTEND;VALUE=DATE:20270121
+SUMMARY:Fertilizer Latino Americano
+DESCRIPTION:Status: Confirmado\nLocal/região: Rio de Janeiro/RJ\nFonte: ht
+ tps://www.nfeiras.com/agricola/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:0cad29c6c624fdf9f8c5852a4c465f7b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270330
+DTEND;VALUE=DATE:20270331
+SUMMARY:nutriFórum Brasil 2027 (data lida em agenda\, confirmar) (data a c
+ onfirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: A definir\nFonte: https://ag
+ roagenda.agr.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:aab95dbe5d1574d47584241605cec255@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270405
+DTEND;VALUE=DATE:20270410
+SUMMARY:Tecnoshow Comigo (B2B e negócios)
+DESCRIPTION:Status: Confirmado\nLocal/região: Rio Verde/GO\nFonte: https:/
+ /www.canalrural.com.br/agricultura/tecnoshow-comigo-2026-reflete-cautela-n
+ o-agro-mas-movimenta-economia-de-rio-verde/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:958f9ebbd807c8edc31cb95927eab932@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270406
+DTEND;VALUE=DATE:20270409
+SUMMARY:Fruit Attraction São Paulo
+DESCRIPTION:Status: Confirmado\nLocal/região: São Paulo/SP\nFonte: https:
+ //mapadasfeiras.com.br/feiras/agronegocio
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f19a5b2222638b1f559bc609895f502f@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270408
+DTEND;VALUE=DATE:20270409
+SUMMARY:IT Summit Agro 2027 (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: A definir\nFonte: https://ag
+ roagenda.agr.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:5c65b7a63614e3a1852e3b59a150c54d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270426
+DTEND;VALUE=DATE:20270501
+SUMMARY:Agrishow (máquinas\, insumos e financiamento)
+DESCRIPTION:Status: Confirmado\nLocal/região: Ribeirão Preto/SP\nFonte: h
+ ttps://www.agrishow.com.br/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1650f61373e2fd106022589d8ace5e1@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270430
+DTEND;VALUE=DATE:20270508
+SUMMARY:Leadcultura Insights (online\, pós-Agrishow) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Online\nFonte: Informação 
+ do Ben\nObs.: Data exata a definir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:f86a9410d1fd84a3cfd16853966d432b@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270511
+DTEND;VALUE=DATE:20270514
+SUMMARY:FENAGRA (insumos e distribuidores)
+DESCRIPTION:Status: Confirmado\nLocal/região: São Paulo/SP (Anhembi)\nFon
+ te: https://www.nfeiras.com/agricola/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:eb256cb0dea22e779b30a18dad0d2807@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270622
+DTEND;VALUE=DATE:20270625
+SUMMARY:Hortitec (cadeia hortifrutícola) (data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Holambra/SP\nFonte: https://
+ revistacultivar.com.br/noticias?categoria=hortitec
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b1e0810dfc3a2d5e9ae6934ac0b720c3@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270801
+DTEND;VALUE=DATE:20270901
+SUMMARY:Imersão S.A.F.R.A. 10x (Leadcultura\, presencial B2B) (data a conf
+ irmar)
+DESCRIPTION:Status: Projeção\nLocal/região: Alphaville/SP\nFonte: Inform
+ ação do Ben (agosto de 2027)\nObs.: Dia exato a definir.
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:8e6d0bb331bcd558a22295a0dbf0d20d@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270803
+DTEND;VALUE=DATE:20270806
+SUMMARY:Congresso ANDAV (distribuidores)
+DESCRIPTION:Status: Confirmado\nLocal/região: São Paulo/SP (Transamérica
+  Expo Center)\nFonte: https://www.nfeiras.com/agricola/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:24ee1db9fd0548242154c02d268430a8@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20270810
+DTEND;VALUE=DATE:20270814
+SUMMARY:Fenasucro & Agrocana
+DESCRIPTION:Status: Confirmado\nLocal/região: Sertãozinho/SP\nFonte: http
+ s://www.nfeiras.com/maquinas-agricolas/brasil/
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:b164b3c1805396ed7e634a99b5333678@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271110
+DTEND;VALUE=DATE:20271113
+SUMMARY:Conacredi (cooperativas de crédito\, projeção) (data a confirmar
+ )
+DESCRIPTION:Status: Projeção\nLocal/região: A definir\nFonte: Informaç
+ ão do Ben (edição 2026: 11 e 12/11)
+TRANSP:TRANSPARENT
+END:VEVENT
+BEGIN:VEVENT
+UID:32eedfada9d6ba1f1f9d2c1fd6f1c815@leadcultura
+DTSTAMP:20261203T203955Z
+DTSTART;VALUE=DATE:20271124
+DTEND;VALUE=DATE:20271127
+SUMMARY:Congresso de Marketing do Agro ABMRA (19ª edição\, projeção) (
+ data a confirmar)
+DESCRIPTION:Status: Projeção\nLocal/região: São Paulo/SP\nFonte: https:
+ //www.canalrural.com.br/agricultura/agronegocio/abmra-propoe-agenda-de-edu
+ cacao-e-comunicacao-para-o-agro-a-partir-de-2027/
+TRANSP:TRANSPARENT
+END:VEVENT
+END:VCALENDAR
