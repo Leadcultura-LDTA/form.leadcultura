@@ -146,8 +146,8 @@ function calc(a){
 function cookie(n){ var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)')); return m?m[1]:''; }
 function fullPhone(){ return (PAISES[st.a.pais||0][1])+' '+(st.a.fone||''); }
 var rdSent={};
-function rdSend(ident, extra){
-  if(rdSent[ident]) return; rdSent[ident]=1;
+function rdSend(ident, extra, key){
+  key=key||ident; if(rdSent[key]) return; rdSent[key]=1;
   var a=st.a, body={ token_rdstation:RD_TOKEN, identificador:ident, email:a.email };
   if(a.nome) body.nome=a.nome;
   if(a.fone) body.telefone=fullPhone();
@@ -165,11 +165,13 @@ function track(name, params){
   try{ window.gtag && window.gtag('event',name,params||{}); }catch(e){}
 }
 function fb(ev, params){ try{ window.fbq && window.fbq('track',ev,params||{}); }catch(e){} }
+function fbc(ev, params){ try{ window.fbq && window.fbq('trackCustom',ev,params||{}); }catch(e){} }
 /* Chamada a cada resposta: guarda localmente e dispara RD + eventos de analytics nos marcos do funil. */
 function save(event){
   try{ localStorage.setItem('lc_lead', JSON.stringify({leadId:st.leadId, a:st.a, last:event})); }catch(e){}
-  if(event==='lead_created'){ rdSend(RD_ID.email); track('form_lead_email'); fb('Lead'); }
-  else if(event==='answer:3'){ rdSend(RD_ID.contato); track('form_lead_contato'); }
+  if(event==='lead_created'){ rdSend(RD_ID.email); track('form_lead_email'); fbc('EmailCapturado'); }
+  else if(event==='answer:2'){ rdSend(RD_ID.contato,{tags:['form-com-telefone']},'contato-tel'); track('form_lead_contato'); fb('Lead'); }
+  else if(event==='answer:3'){ rdSend(RD_ID.contato,{tags:['form-com-telefone']},'contato-empresa'); }
   else if(event==='finish'){
     var r=st.res, tag=['form-leadcultura','faixa-'+r.band];
     rdSend(r.fmt.id,{tags:tag});
