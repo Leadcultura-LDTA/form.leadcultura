@@ -144,7 +144,7 @@ function calc(a){
 
 /* ===== Integração: ÚNICO ponto de saída dos dados ===== */
 function cookie(n){ var m=document.cookie.match(new RegExp('(?:^|; )'+n+'=([^;]*)')); return m?m[1]:''; }
-function fullPhone(){ return (PAISES[st.a.pais||0][1])+' '+(st.a.fone||''); }
+function fullPhone(){ return PAISES[st.a.pais||0][1]+String(st.a.fone||'').replace(/\D/g,''); }
 var rdSent={};
 function rdSend(ident, extra, key){
   key=key||ident; if(rdSent[key]) return; rdSent[key]=1;

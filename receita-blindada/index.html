@@ -455,7 +455,7 @@ var RD_KEYS = { cargo:"cf_qual_o_seu_cargo", ramo:"cf_qual_seu_ramo_de_ativiade_
     var ids=['cargo','ramo','vend','tempo'];
     for(var i=0;i<ids.length;i++){ if(!v(ids[i])){ erro.textContent='Preencha todos os campos marcados com *.'; return; } }
     if(!document.getElementById('aceite').checked){ erro.textContent='Marque a autorização para continuar.'; return; }
-    var body={ token_rdstation:RD_TOKEN, identificador:RD_ID, email:email.toLowerCase(), nome:nome, telefone:'+55 '+v('whats'), empresa:v('empresa'), cargo:v('cargo'), tags:['receita-blindada','convite-28-11'] };
+    var body={ token_rdstation:RD_TOKEN, identificador:RD_ID, email:email.toLowerCase(), nome:nome, telefone:'+55'+v('whats').replace(/\D/g,''), empresa:v('empresa'), cargo:v('cargo'), tags:['receita-blindada','convite-28-11'] };
     body[RD_KEYS.cargo]=v('cargo'); body[RD_KEYS.ramo]=v('ramo'); body[RD_KEYS.vend]=v('vend'); body[RD_KEYS.tempo]=v('tempo');
     var u=utms(); for(var k in u) body[k]=u[k];
     btn.disabled=true; btn.style.opacity='.7';
