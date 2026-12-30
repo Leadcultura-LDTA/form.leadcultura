@@ -300,3 +300,33 @@ html[data-standalone="true"] [data-reveal]{opacity:1!important;translate:none!im
 
 /* Biografias: texto visível no card, trajetória completa no diálogo. */
 .speaker-summary{font-family:var(--body);font-size:14px;line-height:1.75;color:#c9c1b1;margin-top:14px}.speaker-card .speaker-info{display:flex;flex-direction:column}.speaker-dialog{max-height:85dvh;overflow-y:auto;overscroll-behavior:contain}.speaker-summary{margin-bottom:20px}.speaker-card .speaker-more{margin-top:auto}.speaker-card:nth-child(n+3){display:flex;flex-direction:column}.speaker-card:nth-child(n+3) .speaker-photo{flex:none}.speaker-card:nth-child(n+3) .speaker-info{flex:1}.speaker-card:nth-child(-n+2) .speaker-more{margin-top:20px}
+
+/* Página de obrigado */
+.ty-main{padding-bottom:70px;background:radial-gradient(ellipse at 50% -10%,#2b2820 0,transparent 55%)}
+.ty-hero{max-width:820px;text-align:center;padding-top:54px}
+.ty-check{width:68px;height:68px;margin:0 auto 22px;border-radius:50%;display:grid;place-items:center;color:#0a0a09;background:linear-gradient(135deg,#e2cd9f,#c4a365);box-shadow:0 0 0 8px #c9aa7222,0 12px 34px #c9aa7230}
+.ty-eyebrow{font-size:11px;font-weight:700;letter-spacing:.2em;color:var(--gold);margin-bottom:16px}
+.ty-hero h1{font-size:clamp(42px,6vw,76px);line-height:1.04}
+.ty-lead{font-size:18px;line-height:1.6;color:#d6c8ac;margin:20px auto 0;max-width:560px}
+.ty-card{margin:36px auto 0;max-width:640px;padding:34px 34px 36px;text-align:center;border:1px solid #c9aa72;border-radius:10px;background:linear-gradient(145deg,#24241d,#11120e);box-shadow:0 26px 60px #0008;position:relative}
+.ty-card:before{content:'';position:absolute;top:10px;left:10px;width:24px;height:24px;border-top:1px solid #b69559;border-left:1px solid #b69559}
+.ty-card-tag{display:inline-block;font-size:9px;font-weight:700;letter-spacing:.16em;color:var(--gold);border:1px solid #c9aa7255;border-radius:20px;padding:7px 12px}
+.ty-card h2{font-family:var(--body);font-weight:700;text-transform:none;font-size:27px;line-height:1.25;letter-spacing:-.01em;margin:18px 0 12px}
+.ty-card p{font-size:15px;line-height:1.7;color:#c3b69b;max-width:480px;margin:0 auto}
+.ty-wa{margin-top:26px;width:100%;max-width:420px;font-size:13px}
+.ty-when{max-width:960px;margin-top:54px;display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid #4b422d;border-bottom:1px solid #4b422d}
+.ty-when>div{padding:24px 20px;text-align:center;border-right:1px solid #4b422d;display:flex;flex-direction:column;gap:7px}
+.ty-when>div:last-child{border-right:0}
+.ty-when span{font-size:10px;font-weight:700;letter-spacing:.16em;color:var(--gold)}
+.ty-when strong{font-size:20px;font-weight:650;color:#f8f3e9}
+.ty-when small{font-size:12px;color:#b7aa91}
+.ty-next{max-width:960px;margin-top:56px}
+.ty-next>h2{font-size:clamp(30px,3.4vw,40px);text-align:center;margin-bottom:28px}
+.ty-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:18px}
+.ty-grid article{border:1px solid #46412f;border-radius:8px;padding:26px 24px;background:#10110e;display:flex;flex-direction:column}
+.ty-grid article>span{width:32px;height:32px;border-radius:50%;border:1px solid #c9aa72;color:var(--gold);display:grid;place-items:center;font-size:13px;font-weight:700;margin-bottom:16px}
+.ty-grid h3{font-size:17px;margin-bottom:10px;color:#efe5d2}
+.ty-grid p{font-size:14px;line-height:1.7;color:#bfb097}
+.ty-link{margin-top:auto;padding-top:18px;font-size:12px;font-weight:650;color:var(--gold);text-underline-offset:4px}
+.ty-next .back-link{display:block;text-align:center;margin-top:38px;color:#b1a38b}
+@media(max-width:700px){.ty-hero{padding-top:36px}.ty-card{padding:28px 20px 30px}.ty-card h2{font-size:23px}.ty-when,.ty-grid{grid-template-columns:1fr}.ty-when>div{border-right:0;border-bottom:1px solid #4b422d;padding:18px 10px}.ty-when>div:last-child{border-bottom:0}.ty-lead{font-size:16px}}
