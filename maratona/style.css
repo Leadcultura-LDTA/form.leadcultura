@@ -330,3 +330,12 @@ html[data-standalone="true"] [data-reveal]{opacity:1!important;translate:none!im
 .ty-link{margin-top:auto;padding-top:18px;font-size:12px;font-weight:650;color:var(--gold);text-underline-offset:4px}
 .ty-next .back-link{display:block;text-align:center;margin-top:38px;color:#b1a38b}
 @media(max-width:700px){.ty-hero{padding-top:36px}.ty-card{padding:28px 20px 30px}.ty-card h2{font-size:23px}.ty-when,.ty-grid{grid-template-columns:1fr}.ty-when>div{border-right:0;border-bottom:1px solid #4b422d;padding:18px 10px}.ty-when>div:last-child{border-bottom:0}.ty-lead{font-size:16px}}
+
+/* Patrocinadores: grade organizada, ultima linha centralizada, logos no mesmo tamanho */
+.sponsor-grid{display:flex;flex-wrap:wrap;justify-content:center;gap:18px;padding:30px}
+.sponsor-grid>.sponsor-card{grid-column:auto;flex:0 0 calc((100% - 54px)/4);max-width:calc((100% - 54px)/4);min-height:150px;padding:20px 24px;background:#f4f0e6;box-shadow:none}
+.sponsor-card img{width:100%;height:84px;object-fit:contain;border-radius:6px;mix-blend-mode:multiply}
+.sponsor-card[data-sponsor="Noctua Business"] img,.sponsor-card[data-sponsor="CHA Agromkt"] img{width:auto;max-width:100%;height:84px;mix-blend-mode:normal}
+.sponsor-card .mf-wordmark{font-size:26px;letter-spacing:.04em}
+@media(max-width:900px){.sponsor-grid>.sponsor-card{flex-basis:calc((100% - 36px)/3);max-width:calc((100% - 36px)/3)}}
+@media(max-width:700px){.sponsor-grid{padding:16px;gap:12px}.sponsor-grid>.sponsor-card{flex-basis:calc((100% - 12px)/2);max-width:calc((100% - 12px)/2);min-height:112px;padding:14px}.sponsor-card img,.sponsor-card[data-sponsor="Noctua Business"] img,.sponsor-card[data-sponsor="CHA Agromkt"] img{height:62px}.sponsor-card .mf-wordmark{font-size:19px}}
